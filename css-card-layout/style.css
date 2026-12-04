@@ -1,0 +1,198 @@
+
+/* 1. Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f4fb;
+    color: #292943;
+    padding: 40px 7%;
+}
+
+/* 2. Header */
+.header {
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #6355a5;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #85849a;
+    font-size: 15px;
+}
+
+/* 3. Dashboard layout */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 4. Individual cards */
+.card {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #eceaf5;
+    box-shadow: 0 5px 20px rgba(55, 45, 100, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(55, 45, 100, 0.12);
+}
+
+.card h2 {
+    font-size: 17px;
+    color: #77738f;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #9290a4;
+    line-height: 1.6;
+}
+
+/* 5. Large numbers */
+.card .number {
+    font-size: 34px;
+    font-weight: bold;
+    color: #6859ad;
+    margin-bottom: 8px;
+}
+
+/* 6. Wide progress card */
+.wide-card {
+    grid-column: 1 / -1;
+    background: linear-gradient(120deg, #eeeaff, #eaf3ff);
+}
+
+.wide-card h2 {
+    color: #51468c;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    margin: 18px 0 10px;
+    overflow: hidden;
+}
+
+.progress {
+    width: 75%;
+    height: 100%;
+    background: linear-gradient(90deg, #a18be8, #83b5ed);
+    border-radius: 20px;
+}
+
+/* 7. Footer */
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #9693a8;
+    font-size: 13px;
+}
+
+/* 8. Tablet layout */
+@media (max-width: 900px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 9. Mobile layout */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 18px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .wide-card {
+        grid-column: auto;
+    }
+
+    .card {
+        padding: 23px;
+    }
+}
+
+/* Card icons and labels */
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f0edff;
+    border-radius: 14px;
+    font-size: 23px;
+}
+
+.tag {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #7565b3;
+    background: #f0edff;
+    padding: 7px 11px;
+    border-radius: 20px;
+}
+
+.focus-card {
+    border-top: 4px solid #a58be8;
+}
+
+.goals-card {
+    border-top: 4px solid #82b6e9;
+}
+
+.streak-card {
+    border-top: 4px solid #f1a4b8;
+}
+
+.card-footer {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid #f0eef5;
+    font-size: 12px;
+    color: #8176ad;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #69618d;
+}
+
+.progress-info strong {
+    color: #6355a5;
+}
