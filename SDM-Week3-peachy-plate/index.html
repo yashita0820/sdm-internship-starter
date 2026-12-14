@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Peachy Plate | Discover Deliciousness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <header>
+    <h1>Peachy Plate 🍑</h1>
+    <p>A little inspiration for your next delicious meal.</p>
+</header>
+
+    <main>
+
+        <section class="search-section">
+            <h2>Find Your Favourite Recipe</h2>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for a recipe..."
+                >
+
+                <button id="searchBtn">Search</button>
+<button id="clearBtn">Clear</button>
+            </div>
+        </section>
+
+       <p id="message">What's cooking today? 🍴</p>
+
+        <section id="recipeContainer" class="recipe-container">
+            <!-- Recipe cards will appear here -->
+        </section>
+
+<!-- Recipe Details Modal -->
+<div id="recipeModal" class="modal">
+
+    <div class="modal-content">
+
+        <button id="closeModal" class="close-btn">&times;</button>
+
+        <img id="modalImage" src="" alt="Recipe">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalCategory"></p>
+
+        <h3>Ingredients</h3>
+        <ul id="modalIngredients"></ul>
+
+        <h3>Instructions</h3>
+        <p id="modalInstructions"></p>
+
+    </div>
+
+</div>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ by Yashita</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
