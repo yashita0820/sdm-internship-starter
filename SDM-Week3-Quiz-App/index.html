@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzy - BrainBloom </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <header>
+            <h1>BrainBloom 🌸</h1>
+            <p>Test your knowledge and have fun!</p>
+        </header>
+
+        <div class="quiz-box" id="quizBox">
+
+            <div class="quiz-info">
+                <span id="questionNumber">Question 1 of 10</span>
+                <span class="timer">⏱ <span id="timer">15</span>s</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div class="options" id="options">
+                <button class="option">Option 1</button>
+                <button class="option">Option 2</button>
+                <button class="option">Option 3</button>
+                <button class="option">Option 4</button>
+            </div>
+
+            <p id="feedback"></p>
+
+            <button id="nextBtn" disabled>Next Question →</button>
+
+        </div>
+
+        <div class="result-box" id="resultBox" hidden>
+            <h2>Quiz Completed! 🎉</h2>
+            <p>Your final score is:</p>
+            <h1 id="finalScore">0 / 10</h1>
+            <p id="resultMessage"></p>
+            <button id="restartBtn">Play Again ↻</button>
+        </div>
+
+        <footer>
+          Made with 💜 by BrainBloom
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
