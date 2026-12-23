@@ -1,0 +1,45 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,500,1,1&family=Nunito+Sans:wght@400;500;600;700;800&family=Righteous&display=swap');
+
+:root {
+  font-family: 'Nunito Sans', sans-serif;
+  color: #392D29;
+  background: #F8F1EA;
+
+  --primary: #A74438;
+  --primary-light: #C96B59;
+  --cream: #F8F1EA;
+  --white: #FFFFFF;
+  --dark: #392D29;
+  --muted: #8B7770;
+  --peach: #E9B6A3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--cream);
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--peach);
+  color: var(--dark);
+}
